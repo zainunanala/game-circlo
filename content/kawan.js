@@ -1,0 +1,37 @@
+/* Kawan Lumora: delapan NPC bergaya kawaii, satu di setiap dunia. Tokoh asli CIRCLO; bentuknya dibuat di js/kawan.js.
+   Mereka bercerita dari materi booklet dunia itu (content/materi.js), jadi tidak perlu menulis isi pelajaran di sini.
+   hair = [model, warna, warna helai kedua] ; baju = { atas, rok, renda, lengan, kaus, sepatu } ; hias = [[nama hiasan, ...isi]] */
+CIRCLO.kawan = {
+  momo: { world: 1, name: 'Momo', role: 'Kawan pengamat', skin: '#ffdccb', hair: ['ombak', '#93dcc0', '#ff9cc4'], eye: 'toska', face: 'binar',
+    baju: { atas: '#fff6ea', rok: '#c7b1ee', renda: '#ffffff', lengan: '#fff6ea', kaus: '#ffb9d3', sepatu: '#7d63bd', titik: '#fff3b8' },
+    hias: [['beruang', '#7ccdaf', '#ffc6dc'], ['kacamataBintang', '#ff8fbd', '#fff0a8'], ['tali', '#7d63bd'], ['tasBintang', '#ffd96b'], ['jepit', '#ffd96b']],
+    line: ['Aku suka memperhatikan hal kecil. Hari ini aku memperhatikan kamu datang!', 'Kacamata bintangku tidak ada lensanya. Tapi rasanya semua jadi lebih terang.'] },
+  renda: { world: 2, name: 'Renda', role: 'Kawan penenang', skin: '#fdeee8', hair: ['panjang', '#33303d', '#5b5668'], eye: 'perak', face: 'lembut',
+    baju: { atas: '#2f2c38', rok: '#3c3947', renda: '#ffffff', lengan: '#fffaf4', kaus: '#ffffff', sepatu: '#2b2833', celemek: '#fffaf4' },
+    hias: [['lop', '#fbf6f2', '#e9d6dc'], ['bandoRenda', '#ffffff', '#2b2833'], ['pitaDada', '#2b2833', '#ffd6e0'], ['bunga', -0.3, 0.2, 0.3, '#ffffff', '#5b5668']],
+    line: ['Aku menjahit renda saat pikiranku ramai. Satu tusuk, satu napas.', 'Hitam dan putih bisa berteman baik di satu baju. Perasaan juga begitu.'] },
+  pita: { world: 3, name: 'Pita', role: 'Kawan yang setia', skin: '#ffe0d2', hair: ['kuncir', '#f79fc3', '#4a3a4c'], eye: 'senja', face: 'ceria',
+    baju: { atas: '#fff3f6', rok: '#ffc7da', renda: '#ffffff', lengan: '#ffd9e6', kaus: '#ffffff', sepatu: '#d9688f', renda2: '#d9688f' },
+    hias: [['kelinci', '#fff7f4', '#ffb3cb'], ['pita', -0.33, 0.24, 0.26, 0.11, '#d9688f'], ['pitaDada', '#d9688f', '#ffffff'], ['silang', '#d9688f']],
+    line: ['Simpul pitaku kuat, tapi tidak mengikat. Pertemanan juga sebaiknya begitu.', 'Kupingku panjang supaya aku bisa mendengar cerita sampai selesai.'] },
+  gara: { world: 4, name: 'Gara', role: 'Kawan pemberani', skin: '#f7dfd8', hair: ['bob', '#a9d4f5', '#c6b2ee'], eye: 'ungu', face: 'semangat',
+    baju: { atas: '#fbfcff', rok: '#5877b8', renda: '#e8f1ff', lengan: '#fbfcff', kaus: '#ffffff', sepatu: '#33477c' },
+    hias: [['kerahLaut', '#5877b8', '#ffffff'], ['pitaDada', '#e2798f', '#ffffff'], ['sirip', '#7fa9dc', '#dcecff'], ['ekorPaus', '#6f98d0', '#e3efff'], ['topiKelasi', '#ffffff', '#5877b8']],
+    line: ['Suaraku kecil, tapi kapal pun diarahkan oleh kemudi yang kecil.', 'Berani bukan berarti tidak takut. Aku juga sering deg-degan, lho.'] },
+  wafa: { world: 5, name: 'Wafa', role: 'Kawan yang teliti', skin: '#ffe6d6', hair: ['layer', '#f8e6bd', '#ffc9d8'], eye: 'madu', face: 'lembut',
+    baju: { atas: '#fff4e2', rok: '#a96f49', renda: '#ffe7c8', lengan: '#ffcfdd', kaus: '#fff4e2', sepatu: '#7a4a30', titik: '#ffd9a0' },
+    hias: [['cepolPolka', '#ff9fbd', '#ffffff'], ['stroberi', 0.31, 0.21, 0.27, 0.085], ['tasWafel', '#e6ab63', '#b9763b'], ['pitaDada', '#ff9fbd', '#ffffff']],
+    line: ['Sebelum kue masuk oven, resepnya kubaca dua kali. Pesan juga kubaca dua kali.', 'Tasku berbentuk wafel. Jangan digigit, ya. Sudah ada yang mencoba.'] },
+  lala: { world: 6, name: 'Lala', role: 'Kawan penjelajah', skin: '#ffe3da', hair: ['jabrik', '#c9b2f0', '#ffd0e4'], eye: 'ungu', face: 'ceria',
+    baju: { atas: '#ffffff', rok: '#a9dcf2', renda: '#ffffff', lengan: '#d9ccf7', kaus: '#fff3b8', sepatu: '#8f78cf', awan: 1 },
+    hias: [['anjing', '#fff3ea', '#c9a7e6'], ['pelangi', 0.29, 0.25, 0.27, 0.12], ['jepit', '#ffd96b'], ['kalungBintang', '#ffd96b']],
+    line: ['Pelangi muncul setelah hujan dan cahaya bertemu. Dua-duanya perlu.', 'Kalau jalannya bercabang, aku berhenti dulu. Baru memilih.'] },
+  kerang: { world: 7, name: 'Kerang', role: 'Kawan pemimpi', skin: '#f9cfae', hair: ['cepol', '#ffb98f', '#ffd9b0'], eye: 'mint', face: 'binar',
+    baju: { atas: '#fff1dc', rok: '#58bdb4', renda: '#fff1dc', lengan: '#8fd8cc', kaus: '#f9cfae', sepatu: '#e58a6b' },
+    hias: [['bunga', -0.31, 0.21, 0.29, '#ff7f8e', '#ffe08a'], ['kerang', 0.3, 0.2, 0.3, 0.1, '#ffd9e4'], ['kalungKerang', '#ffd9e4'], ['lumba', '#8fbfe0', '#eef7ff']],
+    line: ['Di dalam kerang ada suara laut. Di dalam mimpi ada suara kecilmu sendiri.', 'Mutiara dibuat pelan-pelan, selapis demi selapis.'] },
+  arbei: { world: 8, name: 'Arbei', role: 'Kawan yang ceria', skin: '#ffdcc4', hair: ['kuncirSatu', '#f2a65e', '#ffcf8f'], eye: 'zaitun', face: 'ceria',
+    baju: { atas: '#fff6ec', rok: '#e96a78', renda: '#ffffff', lengan: '#8a5f49', kaus: '#ffffff', sepatu: '#7a4a38', kardigan: '#8a5f49', titik: '#ffe9b8' },
+    hias: [['stroberi', -0.3, 0.22, 0.28, 0.095], ['pitaDada', '#ff9fb8', '#ffffff'], ['bunga', -0.17, 0.32, 0.24, '#ffffff', '#ffd24a'], ['keranjang', '#c79258', '#e6404f']],
+    line: ['Pagi ini aku minum air dulu, baru petik stroberi. Urutannya penting!', 'Kardiganku punya dua saku. Satu untuk buah, satu untuk istirahat.'] }
+};

@@ -1,0 +1,4 @@
+# Browser selalu menanyakan versi terbaru, supaya pembaruan game langsung terlihat
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache"
+</IfModule>
